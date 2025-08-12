@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scientific Operations Calculator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="calculator-container">
+        <h1>Scientific Operations Calculator</h1>
+
+        <div class="display-section">
+            <input type="text" id="display" readonly placeholder="0">
+            <input type="text" id="expression" readonly placeholder="Enter expression">
+        </div>
+
+        <div class="buttons-section">
+            <div class="scientific-functions">
+                <button class="function-btn" data-function="sin">sin</button>
+                <button class="function-btn" data-function="cos">cos</button>
+                <button class="function-btn" data-function="tan">tan</button>
+                <button class="function-btn" data-function="log">log</button>
+                <button class="function-btn" data-function="ln">ln</button>
+                <button class="function-btn" data-function="sqrt">√</button>
+                <button class="function-btn" data-function="cbrt">∛</button>
+                <button class="function-btn" data-function="abs">abs</button>
+                <button class="function-btn" data-function="exp">exp</button>
+                <button class="function-btn" data-function="floor">floor</button>
+                <button class="function-btn" data-function="ceil">ceil</button>
+                <button class="function-btn" data-function="fact">!</button>
+            </div>
+
+            <div class="main-keypad">
+                <div class="row">
+                    <button class="clear-btn">C</button>
+                    <button class="clear-btn">CE</button>
+                    <button class="operator-btn">(</button>
+                    <button class="operator-btn">)</button>
+                    <button class="operator-btn">%</button>
+                </div>
+
+                <div class="row">
+                    <button class="number-btn">7</button>
+                    <button class="number-btn">8</button>
+                    <button class="number-btn">9</button>
+                    <button class="operator-btn">/</button>
+                    <button class="operator-btn">^</button>
+                </div>
+
+                <div class="row">
+                    <button class="number-btn">4</button>
+                    <button class="number-btn">5</button>
+                    <button class="number-btn">6</button>
+                    <button class="operator-btn">×</button>
+                </div>
+
+                <div class="row">
+                    <button class="number-btn">1</button>
+                    <button class="number-btn">2</button>
+                    <button class="number-btn">3</button>
+                    <button class="operator-btn">-</button>
+                    <button class="function-btn">log</button>
+                </div>
+
+                <div class="row">
+                    <button class="number-btn">0</button>
+                    <button class="number-btn">.</button>
+                    <button class="equals-btn">=</button>
+                    <button class="operator-btn">+</button>
+                    <button class="function-btn">ln</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="history-section">
+            <h3>History</h3>
+            <div id="history-list"></div>
+            <button onclick="clearHistory()">Clear History</button>
+        </div>
+
+        <div class="error-section">
+            <div id="error-message" class="error-message"></div>
+        </div>
+    </div>
+
+    <script src="calculator.js"></script>
+</body>
+
+</html>
